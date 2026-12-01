@@ -1,1 +1,2 @@
 - 2026-12-01 docs: add connection-troubleshooting section
+- 2026-12-01 refactor: unify error wrapping in MCP tool handlers
