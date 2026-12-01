@@ -1,0 +1,1 @@
+- 2026-12-01 docs: add connection-troubleshooting section
