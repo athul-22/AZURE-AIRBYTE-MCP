@@ -4,3 +4,4 @@
 - 2026-12-01 perf: avoid double-fetch in connection health check
 - 2026-12-01 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-01 docs: note rate limits for Airbyte Cloud API
+- 2026-12-01 feat: add retry-with-backoff to destination sync
