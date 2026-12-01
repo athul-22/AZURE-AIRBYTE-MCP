@@ -8,3 +8,4 @@
 - 2026-12-01 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-01 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-01 refactor: split monolithic main.py dispatch into handlers
+- 2026-12-01 refactor: split monolithic main.py dispatch into handlers
