@@ -5,3 +5,4 @@
 - 2026-12-01 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-01 docs: note rate limits for Airbyte Cloud API
 - 2026-12-01 feat: add retry-with-backoff to destination sync
+- 2026-12-01 fix: retry on 429 from Airbyte API with jitter
