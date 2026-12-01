@@ -1,3 +1,4 @@
 - 2026-12-01 docs: add connection-troubleshooting section
 - 2026-12-01 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-01 feat: support OAuth rotation for Azure AD source
+- 2026-12-01 perf: avoid double-fetch in connection health check
