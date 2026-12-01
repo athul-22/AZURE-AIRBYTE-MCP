@@ -10,3 +10,4 @@
 - 2026-12-01 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-01 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-01 fix: close leaked HTTP session on worker crash
+- 2026-12-01 chore: update .gitignore for venv artifacts
