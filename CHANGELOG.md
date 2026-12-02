@@ -21,3 +21,4 @@
 - 2026-12-02 chore: bump airbyte-api dep to 0.52.x
 - 2026-12-02 docs: expand MCP server setup instructions
 - 2026-12-02 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-02 feat: introduce MCP tool for connection catalog lookup
