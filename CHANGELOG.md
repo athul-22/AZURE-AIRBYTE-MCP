@@ -29,3 +29,4 @@
 - 2026-12-02 fix: guard against empty catalog in discovery call
 - 2026-12-02 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-02 refactor: extract sync-config builder into its own module
+- 2026-12-02 docs: expand MCP server setup instructions
