@@ -27,3 +27,4 @@
 - 2026-12-02 chore: tidy unused imports
 - 2026-12-02 feat: introduce MCP tool for connection catalog lookup
 - 2026-12-02 fix: guard against empty catalog in discovery call
+- 2026-12-02 refactor: split monolithic main.py dispatch into handlers
