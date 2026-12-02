@@ -26,3 +26,4 @@
 - 2026-12-02 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-02 chore: tidy unused imports
 - 2026-12-02 feat: introduce MCP tool for connection catalog lookup
+- 2026-12-02 fix: guard against empty catalog in discovery call
