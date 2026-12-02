@@ -13,3 +13,4 @@
 - 2026-12-01 chore: update .gitignore for venv artifacts
 - 2026-12-02 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-02 chore: tidy unused imports
+- 2026-12-02 docs: note rate limits for Airbyte Cloud API
