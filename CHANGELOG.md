@@ -12,3 +12,4 @@
 - 2026-12-01 fix: close leaked HTTP session on worker crash
 - 2026-12-01 chore: update .gitignore for venv artifacts
 - 2026-12-02 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-02 chore: tidy unused imports
