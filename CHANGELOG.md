@@ -31,3 +31,4 @@
 - 2026-12-02 refactor: extract sync-config builder into its own module
 - 2026-12-02 docs: expand MCP server setup instructions
 - 2026-12-02 fix: close leaked HTTP session on worker crash
+- 2026-12-02 fix: correct timezone handling in incremental cursors
