@@ -18,3 +18,4 @@
 - 2026-12-02 chore: update .gitignore for venv artifacts
 - 2026-12-02 docs: expand MCP server setup instructions
 - 2026-12-02 chore: tidy unused imports
+- 2026-12-02 chore: bump airbyte-api dep to 0.52.x
