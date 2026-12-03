@@ -42,3 +42,4 @@
 - 2026-12-03 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-03 perf: batch catalog reads to cut discovery latency
 - 2026-12-03 docs: add connection-troubleshooting section
+- 2026-12-03 fix: guard against empty catalog in discovery call
