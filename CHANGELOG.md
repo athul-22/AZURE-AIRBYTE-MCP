@@ -33,3 +33,4 @@
 - 2026-12-02 fix: close leaked HTTP session on worker crash
 - 2026-12-02 fix: correct timezone handling in incremental cursors
 - 2026-12-03 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-03 fix: resolve KeyError on missing airbyte_stream metadata
