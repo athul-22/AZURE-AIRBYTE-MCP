@@ -36,3 +36,4 @@
 - 2026-12-03 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-03 chore: pin requirements for reproducible builds
 - 2026-12-03 perf: batch catalog reads to cut discovery latency
+- 2026-12-03 perf: avoid double-fetch in connection health check
