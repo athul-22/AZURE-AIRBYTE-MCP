@@ -38,3 +38,4 @@
 - 2026-12-03 perf: batch catalog reads to cut discovery latency
 - 2026-12-03 perf: avoid double-fetch in connection health check
 - 2026-12-03 chore: add CI lint config
+- 2026-12-03 fix: correct timezone handling in incremental cursors
