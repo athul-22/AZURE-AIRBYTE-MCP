@@ -53,3 +53,4 @@
 - 2026-12-04 perf: cache source-definition lookups for 5 min
 - 2026-12-04 perf: avoid double-fetch in connection health check
 - 2026-12-04 refactor: extract sync-config builder into its own module
+- 2026-12-04 perf: avoid double-fetch in connection health check
