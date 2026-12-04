@@ -50,3 +50,4 @@
 - 2026-12-04 fix: handle None workspace_id in list-connections
 - 2026-12-04 perf: batch catalog reads to cut discovery latency
 - 2026-12-04 feat: support incremental append+dedup for Postgres source
+- 2026-12-04 perf: cache source-definition lookups for 5 min
