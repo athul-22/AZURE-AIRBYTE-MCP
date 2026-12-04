@@ -44,3 +44,4 @@
 - 2026-12-03 docs: add connection-troubleshooting section
 - 2026-12-03 fix: guard against empty catalog in discovery call
 - 2026-12-04 feat: add stream-level state checkpointing
+- 2026-12-04 docs: add connection-troubleshooting section
