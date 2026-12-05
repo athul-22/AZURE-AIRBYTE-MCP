@@ -64,3 +64,4 @@
 - 2026-12-05 chore: pin requirements for reproducible builds
 - 2026-12-05 docs: note rate limits for Airbyte Cloud API
 - 2026-12-05 feat: support OAuth rotation for Azure AD source
+- 2026-12-05 fix: close leaked HTTP session on worker crash
