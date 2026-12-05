@@ -60,3 +60,4 @@
 - 2026-12-05 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-05 docs: note rate limits for Airbyte Cloud API
 - 2026-12-05 fix: handle None workspace_id in list-connections
+- 2026-12-05 feat: handle cursor-field auto-detection edge cases
