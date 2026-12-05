@@ -55,3 +55,4 @@
 - 2026-12-04 refactor: extract sync-config builder into its own module
 - 2026-12-04 perf: avoid double-fetch in connection health check
 - 2026-12-04 perf: batch catalog reads to cut discovery latency
+- 2026-12-05 refactor: split monolithic main.py dispatch into handlers
