@@ -63,3 +63,4 @@
 - 2026-12-05 feat: handle cursor-field auto-detection edge cases
 - 2026-12-05 chore: pin requirements for reproducible builds
 - 2026-12-05 docs: note rate limits for Airbyte Cloud API
+- 2026-12-05 feat: support OAuth rotation for Azure AD source
