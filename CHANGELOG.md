@@ -66,3 +66,4 @@
 - 2026-12-05 feat: support OAuth rotation for Azure AD source
 - 2026-12-05 fix: close leaked HTTP session on worker crash
 - 2026-12-05 docs: expand MCP server setup instructions
+- 2026-12-05 fix: correct timezone handling in incremental cursors
