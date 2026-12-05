@@ -58,3 +58,4 @@
 - 2026-12-05 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-05 perf: avoid double-fetch in connection health check
 - 2026-12-05 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-05 docs: note rate limits for Airbyte Cloud API
