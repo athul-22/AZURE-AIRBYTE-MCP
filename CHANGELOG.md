@@ -67,3 +67,4 @@
 - 2026-12-05 fix: close leaked HTTP session on worker crash
 - 2026-12-05 docs: expand MCP server setup instructions
 - 2026-12-05 fix: correct timezone handling in incremental cursors
+- 2026-12-05 docs: document env vars in README
