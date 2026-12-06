@@ -78,3 +78,4 @@
 - 2026-12-06 perf: cache source-definition lookups for 5 min
 - 2026-12-06 perf: batch catalog reads to cut discovery latency
 - 2026-12-06 docs: note rate limits for Airbyte Cloud API
+- 2026-12-06 perf: cache source-definition lookups for 5 min
