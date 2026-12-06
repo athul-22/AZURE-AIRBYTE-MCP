@@ -75,3 +75,4 @@
 - 2026-12-06 chore: add CI lint config
 - 2026-12-06 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-06 feat: support incremental append+dedup for Postgres source
+- 2026-12-06 perf: cache source-definition lookups for 5 min
