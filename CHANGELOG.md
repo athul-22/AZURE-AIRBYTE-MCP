@@ -72,3 +72,4 @@
 - 2026-12-05 chore: tidy unused imports
 - 2026-12-06 fix: correct timezone handling in incremental cursors
 - 2026-12-06 perf: avoid double-fetch in connection health check
+- 2026-12-06 chore: add CI lint config
