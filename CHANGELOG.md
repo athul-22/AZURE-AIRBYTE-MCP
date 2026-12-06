@@ -76,3 +76,4 @@
 - 2026-12-06 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-06 feat: support incremental append+dedup for Postgres source
 - 2026-12-06 perf: cache source-definition lookups for 5 min
+- 2026-12-06 perf: batch catalog reads to cut discovery latency
