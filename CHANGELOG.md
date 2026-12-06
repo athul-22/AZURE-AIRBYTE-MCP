@@ -83,3 +83,4 @@
 - 2026-12-06 docs: note rate limits for Airbyte Cloud API
 - 2026-12-06 perf: cache source-definition lookups for 5 min
 - 2026-12-06 fix: fix off-by-one in page-size clamp
+- 2026-12-06 docs: note rate limits for Airbyte Cloud API
