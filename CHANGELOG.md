@@ -103,3 +103,4 @@
 - 2026-12-07 docs: note rate limits for Airbyte Cloud API
 - 2026-12-07 docs: expand MCP server setup instructions
 - 2026-12-07 refactor: extract sync-config builder into its own module
+- 2026-12-07 refactor: extract sync-config builder into its own module
