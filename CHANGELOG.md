@@ -91,3 +91,4 @@
 - 2026-12-06 chore: update .gitignore for venv artifacts
 - 2026-12-07 docs: expand MCP server setup instructions
 - 2026-12-07 fix: correct timezone handling in incremental cursors
+- 2026-12-07 perf: avoid double-fetch in connection health check
