@@ -89,3 +89,4 @@
 - 2026-12-06 chore: tidy unused imports
 - 2026-12-06 feat: add schema-eviction policy for stale streams
 - 2026-12-06 chore: update .gitignore for venv artifacts
+- 2026-12-07 docs: expand MCP server setup instructions
