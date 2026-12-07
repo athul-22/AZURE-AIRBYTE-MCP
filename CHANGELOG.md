@@ -101,3 +101,4 @@
 - 2026-12-07 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-07 perf: batch catalog reads to cut discovery latency
 - 2026-12-07 docs: note rate limits for Airbyte Cloud API
+- 2026-12-07 docs: expand MCP server setup instructions
