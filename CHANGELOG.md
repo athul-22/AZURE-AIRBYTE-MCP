@@ -99,3 +99,4 @@
 - 2026-12-07 chore: bump airbyte-api dep to 0.52.x
 - 2026-12-07 chore: tidy unused imports
 - 2026-12-07 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-07 perf: batch catalog reads to cut discovery latency
