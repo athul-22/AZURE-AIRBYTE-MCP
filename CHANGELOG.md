@@ -97,3 +97,4 @@
 - 2026-12-07 fix: correct timezone handling in incremental cursors
 - 2026-12-07 chore: add CI lint config
 - 2026-12-07 chore: bump airbyte-api dep to 0.52.x
+- 2026-12-07 chore: tidy unused imports
