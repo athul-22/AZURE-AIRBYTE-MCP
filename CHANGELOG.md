@@ -93,3 +93,4 @@
 - 2026-12-07 fix: correct timezone handling in incremental cursors
 - 2026-12-07 perf: avoid double-fetch in connection health check
 - 2026-12-07 chore: add CI lint config
+- 2026-12-07 docs: add connection-troubleshooting section
