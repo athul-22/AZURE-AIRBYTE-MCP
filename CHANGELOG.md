@@ -122,3 +122,4 @@
 - 2026-12-08 docs: add connection-troubleshooting section
 - 2026-12-08 feat: introduce MCP tool for connection catalog lookup
 - 2026-12-08 docs: note rate limits for Airbyte Cloud API
+- 2026-12-08 docs: add connection-troubleshooting section
