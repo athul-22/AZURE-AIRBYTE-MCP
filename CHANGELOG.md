@@ -105,3 +105,4 @@
 - 2026-12-07 refactor: extract sync-config builder into its own module
 - 2026-12-07 refactor: extract sync-config builder into its own module
 - 2026-12-08 docs: expand MCP server setup instructions
+- 2026-12-08 fix: fix off-by-one in page-size clamp
