@@ -118,3 +118,4 @@
 - 2026-12-08 chore: bump airbyte-api dep to 0.52.x
 - 2026-12-08 docs: note rate limits for Airbyte Cloud API
 - 2026-12-08 chore: tidy unused imports
+- 2026-12-08 fix: guard against empty catalog in discovery call
