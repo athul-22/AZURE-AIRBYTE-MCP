@@ -108,3 +108,4 @@
 - 2026-12-08 fix: fix off-by-one in page-size clamp
 - 2026-12-08 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-08 refactor: extract sync-config builder into its own module
+- 2026-12-08 chore: bump airbyte-api dep to 0.52.x
