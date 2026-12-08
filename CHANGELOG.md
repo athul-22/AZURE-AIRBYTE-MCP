@@ -117,3 +117,4 @@
 - 2026-12-08 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-08 chore: bump airbyte-api dep to 0.52.x
 - 2026-12-08 docs: note rate limits for Airbyte Cloud API
+- 2026-12-08 chore: tidy unused imports
