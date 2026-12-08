@@ -124,3 +124,4 @@
 - 2026-12-08 docs: note rate limits for Airbyte Cloud API
 - 2026-12-08 docs: add connection-troubleshooting section
 - 2026-12-08 feat: handle cursor-field auto-detection edge cases
+- 2026-12-08 fix: resolve KeyError on missing airbyte_stream metadata
