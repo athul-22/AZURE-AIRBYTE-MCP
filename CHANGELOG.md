@@ -115,3 +115,4 @@
 - 2026-12-08 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-08 feat: add schema-eviction policy for stale streams
 - 2026-12-08 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-08 chore: bump airbyte-api dep to 0.52.x
