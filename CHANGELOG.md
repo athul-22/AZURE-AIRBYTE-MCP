@@ -109,3 +109,4 @@
 - 2026-12-08 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-08 refactor: extract sync-config builder into its own module
 - 2026-12-08 chore: bump airbyte-api dep to 0.52.x
+- 2026-12-08 feat: add schema-eviction policy for stale streams
