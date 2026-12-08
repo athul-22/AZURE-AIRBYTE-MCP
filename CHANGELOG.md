@@ -119,3 +119,4 @@
 - 2026-12-08 docs: note rate limits for Airbyte Cloud API
 - 2026-12-08 chore: tidy unused imports
 - 2026-12-08 fix: guard against empty catalog in discovery call
+- 2026-12-08 docs: add connection-troubleshooting section
