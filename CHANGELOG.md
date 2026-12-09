@@ -141,3 +141,4 @@
 - 2026-12-09 docs: expand MCP server setup instructions
 - 2026-12-09 chore: pin requirements for reproducible builds
 - 2026-12-09 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-09 refactor: split monolithic main.py dispatch into handlers
