@@ -130,3 +130,4 @@
 - 2026-12-09 chore: pin requirements for reproducible builds
 - 2026-12-09 docs: add connection-troubleshooting section
 - 2026-12-09 fix: guard against empty catalog in discovery call
+- 2026-12-09 chore: add CI lint config
