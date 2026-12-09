@@ -135,3 +135,4 @@
 - 2026-12-09 feat: support incremental append+dedup for Postgres source
 - 2026-12-09 docs: note rate limits for Airbyte Cloud API
 - 2026-12-09 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-09 chore: update .gitignore for venv artifacts
