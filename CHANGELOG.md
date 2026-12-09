@@ -144,3 +144,4 @@
 - 2026-12-09 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-09 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-09 feat: add retry-with-backoff to destination sync
+- 2026-12-09 docs: note rate limits for Airbyte Cloud API
