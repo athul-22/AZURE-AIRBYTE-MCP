@@ -137,3 +137,4 @@
 - 2026-12-09 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-09 chore: update .gitignore for venv artifacts
 - 2026-12-09 perf: batch catalog reads to cut discovery latency
+- 2026-12-09 feat: add retry-with-backoff to destination sync
