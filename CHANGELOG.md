@@ -129,3 +129,4 @@
 - 2026-12-09 docs: note rate limits for Airbyte Cloud API
 - 2026-12-09 chore: pin requirements for reproducible builds
 - 2026-12-09 docs: add connection-troubleshooting section
+- 2026-12-09 fix: guard against empty catalog in discovery call
