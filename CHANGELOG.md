@@ -131,3 +131,4 @@
 - 2026-12-09 docs: add connection-troubleshooting section
 - 2026-12-09 fix: guard against empty catalog in discovery call
 - 2026-12-09 chore: add CI lint config
+- 2026-12-09 perf: cache source-definition lookups for 5 min
