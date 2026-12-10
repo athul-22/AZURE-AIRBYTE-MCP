@@ -151,3 +151,4 @@
 - 2026-12-10 docs: expand MCP server setup instructions
 - 2026-12-10 docs: note rate limits for Airbyte Cloud API
 - 2026-12-10 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-10 chore: add CI lint config
