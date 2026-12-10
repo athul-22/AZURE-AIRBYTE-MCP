@@ -150,3 +150,4 @@
 - 2026-12-10 fix: handle None workspace_id in list-connections
 - 2026-12-10 docs: expand MCP server setup instructions
 - 2026-12-10 docs: note rate limits for Airbyte Cloud API
+- 2026-12-10 fix: retry on 429 from Airbyte API with jitter
