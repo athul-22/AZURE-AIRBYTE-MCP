@@ -147,3 +147,4 @@
 - 2026-12-09 docs: note rate limits for Airbyte Cloud API
 - 2026-12-10 docs: expand MCP server setup instructions
 - 2026-12-10 perf: batch catalog reads to cut discovery latency
+- 2026-12-10 fix: handle None workspace_id in list-connections
