@@ -154,3 +154,4 @@
 - 2026-12-10 chore: add CI lint config
 - 2026-12-10 refactor: extract sync-config builder into its own module
 - 2026-12-10 fix: correct timezone handling in incremental cursors
+- 2026-12-10 feat: introduce MCP tool for connection catalog lookup
