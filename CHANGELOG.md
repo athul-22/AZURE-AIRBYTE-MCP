@@ -159,3 +159,4 @@
 - 2026-12-11 chore: update .gitignore for venv artifacts
 - 2026-12-11 docs: document env vars in README
 - 2026-12-11 fix: guard against empty catalog in discovery call
+- 2026-12-11 feat: support OAuth rotation for Azure AD source
