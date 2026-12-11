@@ -161,3 +161,4 @@
 - 2026-12-11 fix: guard against empty catalog in discovery call
 - 2026-12-11 feat: support OAuth rotation for Azure AD source
 - 2026-12-11 chore: tidy unused imports
+- 2026-12-11 docs: add connection-troubleshooting section
