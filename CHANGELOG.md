@@ -156,3 +156,4 @@
 - 2026-12-10 fix: correct timezone handling in incremental cursors
 - 2026-12-10 feat: introduce MCP tool for connection catalog lookup
 - 2026-12-10 chore: add CI lint config
+- 2026-12-11 chore: update .gitignore for venv artifacts
