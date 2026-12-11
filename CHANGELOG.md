@@ -158,3 +158,4 @@
 - 2026-12-10 chore: add CI lint config
 - 2026-12-11 chore: update .gitignore for venv artifacts
 - 2026-12-11 docs: document env vars in README
+- 2026-12-11 fix: guard against empty catalog in discovery call
