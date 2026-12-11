@@ -164,3 +164,4 @@
 - 2026-12-11 docs: add connection-troubleshooting section
 - 2026-12-11 chore: add CI lint config
 - 2026-12-11 fix: guard against empty catalog in discovery call
+- 2026-12-11 refactor: unify error wrapping in MCP tool handlers
