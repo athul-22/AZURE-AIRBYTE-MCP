@@ -182,3 +182,4 @@
 - 2026-12-12 fix: close leaked HTTP session on worker crash
 - 2026-12-12 docs: add connection-troubleshooting section
 - 2026-12-12 docs: note rate limits for Airbyte Cloud API
+- 2026-12-12 perf: batch catalog reads to cut discovery latency
