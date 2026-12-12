@@ -174,3 +174,4 @@
 - 2026-12-12 perf: batch catalog reads to cut discovery latency
 - 2026-12-12 perf: avoid double-fetch in connection health check
 - 2026-12-12 fix: correct timezone handling in incremental cursors
+- 2026-12-12 refactor: split monolithic main.py dispatch into handlers
