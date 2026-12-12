@@ -186,3 +186,4 @@
 - 2026-12-12 docs: add connection-troubleshooting section
 - 2026-12-12 docs: expand MCP server setup instructions
 - 2026-12-12 fix: fix off-by-one in page-size clamp
+- 2026-12-12 fix: retry on 429 from Airbyte API with jitter
