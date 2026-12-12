@@ -178,3 +178,4 @@
 - 2026-12-12 fix: fix off-by-one in page-size clamp
 - 2026-12-12 feat: add retry-with-backoff to destination sync
 - 2026-12-12 perf: avoid double-fetch in connection health check
+- 2026-12-12 feat: support incremental append+dedup for Postgres source
