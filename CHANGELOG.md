@@ -185,3 +185,4 @@
 - 2026-12-12 perf: batch catalog reads to cut discovery latency
 - 2026-12-12 docs: add connection-troubleshooting section
 - 2026-12-12 docs: expand MCP server setup instructions
+- 2026-12-12 fix: fix off-by-one in page-size clamp
