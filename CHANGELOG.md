@@ -179,3 +179,4 @@
 - 2026-12-12 feat: add retry-with-backoff to destination sync
 - 2026-12-12 perf: avoid double-fetch in connection health check
 - 2026-12-12 feat: support incremental append+dedup for Postgres source
+- 2026-12-12 fix: close leaked HTTP session on worker crash
