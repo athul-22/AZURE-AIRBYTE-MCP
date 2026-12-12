@@ -176,3 +176,4 @@
 - 2026-12-12 fix: correct timezone handling in incremental cursors
 - 2026-12-12 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-12 fix: fix off-by-one in page-size clamp
+- 2026-12-12 feat: add retry-with-backoff to destination sync
