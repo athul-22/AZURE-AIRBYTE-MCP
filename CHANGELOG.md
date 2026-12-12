@@ -167,3 +167,4 @@
 - 2026-12-11 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-11 docs: add connection-troubleshooting section
 - 2026-12-11 chore: bump airbyte-api dep to 0.52.x
+- 2026-12-12 feat: support incremental append+dedup for Postgres source
