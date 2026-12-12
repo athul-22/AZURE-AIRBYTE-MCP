@@ -172,3 +172,4 @@
 - 2026-12-12 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-12 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-12 perf: batch catalog reads to cut discovery latency
+- 2026-12-12 perf: avoid double-fetch in connection health check
