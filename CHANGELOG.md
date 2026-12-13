@@ -189,3 +189,4 @@
 - 2026-12-12 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-13 perf: cache source-definition lookups for 5 min
 - 2026-12-13 fix: handle None workspace_id in list-connections
+- 2026-12-13 fix: resolve KeyError on missing airbyte_stream metadata
