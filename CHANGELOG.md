@@ -187,3 +187,4 @@
 - 2026-12-12 docs: expand MCP server setup instructions
 - 2026-12-12 fix: fix off-by-one in page-size clamp
 - 2026-12-12 fix: retry on 429 from Airbyte API with jitter
+- 2026-12-13 perf: cache source-definition lookups for 5 min
