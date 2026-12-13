@@ -192,3 +192,4 @@
 - 2026-12-13 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-13 feat: support OAuth rotation for Azure AD source
 - 2026-12-13 fix: fix off-by-one in page-size clamp
+- 2026-12-13 perf: cache source-definition lookups for 5 min
