@@ -201,3 +201,4 @@
 - 2026-12-13 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-13 docs: add connection-troubleshooting section
 - 2026-12-13 docs: document env vars in README
+- 2026-12-13 docs: expand MCP server setup instructions
