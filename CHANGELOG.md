@@ -190,3 +190,4 @@
 - 2026-12-13 perf: cache source-definition lookups for 5 min
 - 2026-12-13 fix: handle None workspace_id in list-connections
 - 2026-12-13 fix: resolve KeyError on missing airbyte_stream metadata
+- 2026-12-13 feat: support OAuth rotation for Azure AD source
