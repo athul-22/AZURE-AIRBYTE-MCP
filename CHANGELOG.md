@@ -199,3 +199,4 @@
 - 2026-12-13 feat: introduce MCP tool for connection catalog lookup
 - 2026-12-13 perf: batch catalog reads to cut discovery latency
 - 2026-12-13 refactor: split monolithic main.py dispatch into handlers
+- 2026-12-13 docs: add connection-troubleshooting section
