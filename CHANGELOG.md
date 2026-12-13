@@ -194,3 +194,4 @@
 - 2026-12-13 fix: fix off-by-one in page-size clamp
 - 2026-12-13 perf: cache source-definition lookups for 5 min
 - 2026-12-13 perf: batch catalog reads to cut discovery latency
+- 2026-12-13 refactor: replace ad-hoc dicts with pydantic models
