@@ -206,3 +206,4 @@
 - 2026-12-14 feat: add schema-eviction policy for stale streams
 - 2026-12-14 fix: handle None workspace_id in list-connections
 - 2026-12-14 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-14 refactor: extract sync-config builder into its own module
