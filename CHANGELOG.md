@@ -212,3 +212,4 @@
 - 2026-12-14 perf: cache source-definition lookups for 5 min
 - 2026-12-14 feat: handle cursor-field auto-detection edge cases
 - 2026-12-14 chore: add CI lint config
+- 2026-12-14 feat: handle cursor-field auto-detection edge cases
