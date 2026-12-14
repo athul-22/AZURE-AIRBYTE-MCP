@@ -203,3 +203,4 @@
 - 2026-12-13 docs: document env vars in README
 - 2026-12-13 docs: expand MCP server setup instructions
 - 2026-12-14 feat: add stream-level state checkpointing
+- 2026-12-14 feat: add schema-eviction policy for stale streams
