@@ -210,3 +210,4 @@
 - 2026-12-14 docs: note rate limits for Airbyte Cloud API
 - 2026-12-14 perf: batch catalog reads to cut discovery latency
 - 2026-12-14 perf: cache source-definition lookups for 5 min
+- 2026-12-14 feat: handle cursor-field auto-detection edge cases
