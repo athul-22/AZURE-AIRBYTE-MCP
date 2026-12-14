@@ -208,3 +208,4 @@
 - 2026-12-14 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-14 refactor: extract sync-config builder into its own module
 - 2026-12-14 docs: note rate limits for Airbyte Cloud API
+- 2026-12-14 perf: batch catalog reads to cut discovery latency
