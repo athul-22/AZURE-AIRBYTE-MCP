@@ -225,3 +225,4 @@
 - 2026-12-15 refactor: extract sync-config builder into its own module
 - 2026-12-15 perf: cache source-definition lookups for 5 min
 - 2026-12-15 fix: correct timezone handling in incremental cursors
+- 2026-12-15 fix: resolve KeyError on missing airbyte_stream metadata
