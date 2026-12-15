@@ -223,3 +223,4 @@
 - 2026-12-15 chore: update .gitignore for venv artifacts
 - 2026-12-15 docs: document env vars in README
 - 2026-12-15 refactor: extract sync-config builder into its own module
+- 2026-12-15 perf: cache source-definition lookups for 5 min
