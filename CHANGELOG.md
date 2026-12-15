@@ -220,3 +220,4 @@
 - 2026-12-15 chore: update .gitignore for venv artifacts
 - 2026-12-15 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-15 fix: fix off-by-one in page-size clamp
+- 2026-12-15 chore: update .gitignore for venv artifacts
