@@ -224,3 +224,4 @@
 - 2026-12-15 docs: document env vars in README
 - 2026-12-15 refactor: extract sync-config builder into its own module
 - 2026-12-15 perf: cache source-definition lookups for 5 min
+- 2026-12-15 fix: correct timezone handling in incremental cursors
