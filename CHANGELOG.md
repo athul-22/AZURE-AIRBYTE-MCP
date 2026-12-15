@@ -215,3 +215,4 @@
 - 2026-12-14 feat: handle cursor-field auto-detection edge cases
 - 2026-12-14 chore: update .gitignore for venv artifacts
 - 2026-12-15 perf: avoid double-fetch in connection health check
+- 2026-12-15 docs: document env vars in README
