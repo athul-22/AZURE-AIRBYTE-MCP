@@ -232,3 +232,4 @@
 - 2026-12-17 refactor: move source auth handling into provider layer
 - 2026-12-17 fix: correct day-boundary drift in incremental cursors
 - 2026-12-17 refactor: extract pagination loop into shared helper
+- 2026-12-17 feat: add parallel stream sync with worker pool
