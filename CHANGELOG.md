@@ -247,3 +247,4 @@
 - 2026-12-17 chore: enable dependabot for python ecosystem
 - 2026-12-17 refactor: extract pagination loop into shared helper
 - 2026-12-17 feat: support per-connection rate-limit budgets
+- 2026-12-17 refactor: split dispatcher into per-domain handlers
