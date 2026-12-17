@@ -236,3 +236,4 @@
 - 2026-12-17 refactor: collapse duplicated error-mapping tables
 - 2026-12-17 perf: memoize workspace lookups per request
 - 2026-12-17 docs: document checkpoint semantics in README
+- 2026-12-17 perf: reduce connection-pool churn in sync worker
