@@ -251,3 +251,4 @@
 - 2026-12-17 chore: tighten ruff lint rules
 - 2026-12-17 docs: add architecture overview diagram link
 - 2026-12-17 fix: correct day-boundary drift in incremental cursors
+- 2026-12-17 refactor: split dispatcher into per-domain handlers
