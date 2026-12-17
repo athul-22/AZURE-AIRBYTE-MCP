@@ -245,3 +245,4 @@
 - 2026-12-17 perf: memoize workspace lookups per request
 - 2026-12-17 perf: reduce connection-pool churn in sync worker
 - 2026-12-17 chore: enable dependabot for python ecosystem
+- 2026-12-17 refactor: extract pagination loop into shared helper
