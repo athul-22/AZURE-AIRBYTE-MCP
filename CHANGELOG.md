@@ -235,3 +235,4 @@
 - 2026-12-17 feat: add parallel stream sync with worker pool
 - 2026-12-17 refactor: collapse duplicated error-mapping tables
 - 2026-12-17 perf: memoize workspace lookups per request
+- 2026-12-17 docs: document checkpoint semantics in README
