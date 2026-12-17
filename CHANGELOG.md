@@ -238,3 +238,4 @@
 - 2026-12-17 docs: document checkpoint semantics in README
 - 2026-12-17 perf: reduce connection-pool churn in sync worker
 - 2026-12-17 refactor: extract pagination loop into shared helper
+- 2026-12-17 feat: add webhook trigger for manual syncs
