@@ -240,3 +240,4 @@
 - 2026-12-17 refactor: extract pagination loop into shared helper
 - 2026-12-17 feat: add webhook trigger for manual syncs
 - 2026-12-17 feat: handle composite cursor keys in incremental mode
+- 2026-12-17 docs: expand MCP tool reference table
