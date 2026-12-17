@@ -229,3 +229,4 @@
 - 2026-12-15 perf: cache source-definition lookups for 5 min
 - 2026-12-17 fix: correct day-boundary drift in incremental cursors
 - 2026-12-17 chore: add pre-commit hook for formatting
+- 2026-12-17 refactor: move source auth handling into provider layer
