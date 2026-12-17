@@ -243,3 +243,4 @@
 - 2026-12-17 docs: expand MCP tool reference table
 - 2026-12-17 refactor: extract pagination loop into shared helper
 - 2026-12-17 perf: memoize workspace lookups per request
+- 2026-12-17 perf: reduce connection-pool churn in sync worker
