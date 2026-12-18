@@ -259,3 +259,4 @@
 - 2026-12-18 fix: fix nil map write in connector config merge
 - 2026-12-18 chore: upgrade requests dependency
 - 2026-12-18 docs: document checkpoint semantics in README
+- 2026-12-18 refactor: extract pagination loop into shared helper
