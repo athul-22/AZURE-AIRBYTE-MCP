@@ -263,3 +263,4 @@
 - 2026-12-18 feat: add parallel stream sync with worker pool
 - 2026-12-18 feat: handle composite cursor keys in incremental mode
 - 2026-12-18 fix: retry idempotently on 502 from Airbyte API
+- 2026-12-18 chore: enable dependabot for python ecosystem
