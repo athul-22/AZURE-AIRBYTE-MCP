@@ -283,3 +283,4 @@
 - 2026-12-18 docs: add runbook for stuck sync jobs
 - 2026-12-18 refactor: split dispatcher into per-domain handlers
 - 2026-12-18 docs: document checkpoint semantics in README
+- 2026-12-18 feat: add parallel stream sync with worker pool
