@@ -270,3 +270,4 @@
 - 2026-12-18 chore: add pre-commit hook for formatting
 - 2026-12-18 feat: add MCP tool for job history retrieval
 - 2026-12-18 fix: release file lock on early return
+- 2026-12-18 perf: reduce connection-pool churn in sync worker
