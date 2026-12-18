@@ -287,3 +287,4 @@
 - 2026-12-18 fix: retry idempotently on 502 from Airbyte API
 - 2026-12-18 docs: add runbook for stuck sync jobs
 - 2026-12-18 feat: support per-connection rate-limit budgets
+- 2026-12-18 refactor: split dispatcher into per-domain handlers
