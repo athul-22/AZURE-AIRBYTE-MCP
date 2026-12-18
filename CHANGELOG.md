@@ -260,3 +260,4 @@
 - 2026-12-18 chore: upgrade requests dependency
 - 2026-12-18 docs: document checkpoint semantics in README
 - 2026-12-18 refactor: extract pagination loop into shared helper
+- 2026-12-18 feat: add parallel stream sync with worker pool
