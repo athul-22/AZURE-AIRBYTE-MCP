@@ -285,3 +285,4 @@
 - 2026-12-18 docs: document checkpoint semantics in README
 - 2026-12-18 feat: add parallel stream sync with worker pool
 - 2026-12-18 fix: retry idempotently on 502 from Airbyte API
+- 2026-12-18 docs: add runbook for stuck sync jobs
