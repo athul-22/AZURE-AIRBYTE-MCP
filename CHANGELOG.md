@@ -273,3 +273,4 @@
 - 2026-12-18 perf: reduce connection-pool churn in sync worker
 - 2026-12-18 feat: handle composite cursor keys in incremental mode
 - 2026-12-18 fix: fix nil map write in connector config merge
+- 2026-12-18 fix: release file lock on early return
