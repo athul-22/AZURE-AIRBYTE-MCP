@@ -254,3 +254,4 @@
 - 2026-12-17 refactor: split dispatcher into per-domain handlers
 - 2026-12-18 feat: add webhook trigger for manual syncs
 - 2026-12-18 refactor: extract pagination loop into shared helper
+- 2026-12-18 feat: handle composite cursor keys in incremental mode
