@@ -282,3 +282,4 @@
 - 2026-12-18 feat: support per-connection rate-limit budgets
 - 2026-12-18 docs: add runbook for stuck sync jobs
 - 2026-12-18 refactor: split dispatcher into per-domain handlers
+- 2026-12-18 docs: document checkpoint semantics in README
