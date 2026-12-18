@@ -265,3 +265,4 @@
 - 2026-12-18 fix: retry idempotently on 502 from Airbyte API
 - 2026-12-18 chore: enable dependabot for python ecosystem
 - 2026-12-18 docs: add runbook for stuck sync jobs
+- 2026-12-18 perf: reduce connection-pool churn in sync worker
