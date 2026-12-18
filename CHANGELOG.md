@@ -258,3 +258,4 @@
 - 2026-12-18 perf: reduce connection-pool churn in sync worker
 - 2026-12-18 fix: fix nil map write in connector config merge
 - 2026-12-18 chore: upgrade requests dependency
+- 2026-12-18 docs: document checkpoint semantics in README
