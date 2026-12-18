@@ -253,3 +253,4 @@
 - 2026-12-17 fix: correct day-boundary drift in incremental cursors
 - 2026-12-17 refactor: split dispatcher into per-domain handlers
 - 2026-12-18 feat: add webhook trigger for manual syncs
+- 2026-12-18 refactor: extract pagination loop into shared helper
