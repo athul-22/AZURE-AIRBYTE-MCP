@@ -294,3 +294,4 @@
 - 2026-12-18 feat: add parallel stream sync with worker pool
 - 2026-12-19 perf: reduce connection-pool churn in sync worker
 - 2026-12-19 refactor: collapse duplicated error-mapping tables
+- 2026-12-19 fix: fix nil map write in connector config merge
