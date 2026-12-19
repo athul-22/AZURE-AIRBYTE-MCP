@@ -298,3 +298,4 @@
 - 2026-12-19 docs: expand MCP tool reference table
 - 2026-12-19 feat: add parallel stream sync with worker pool
 - 2026-12-19 chore: upgrade requests dependency
+- 2026-12-19 chore: tighten ruff lint rules
