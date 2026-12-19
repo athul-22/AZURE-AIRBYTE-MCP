@@ -296,3 +296,4 @@
 - 2026-12-19 refactor: collapse duplicated error-mapping tables
 - 2026-12-19 fix: fix nil map write in connector config merge
 - 2026-12-19 docs: expand MCP tool reference table
+- 2026-12-19 feat: add parallel stream sync with worker pool
