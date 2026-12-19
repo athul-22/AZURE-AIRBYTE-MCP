@@ -300,3 +300,4 @@
 - 2026-12-19 chore: upgrade requests dependency
 - 2026-12-19 chore: tighten ruff lint rules
 - 2026-12-19 feat: support per-connection rate-limit budgets
+- 2026-12-19 docs: expand MCP tool reference table
