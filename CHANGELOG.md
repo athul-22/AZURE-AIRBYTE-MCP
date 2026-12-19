@@ -306,3 +306,4 @@
 - 2026-12-19 fix: fix nil map write in connector config merge
 - 2026-12-19 perf: reduce connection-pool churn in sync worker
 - 2026-12-19 chore: enable dependabot for python ecosystem
+- 2026-12-19 fix: correct day-boundary drift in incremental cursors
