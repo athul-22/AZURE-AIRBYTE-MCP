@@ -313,3 +313,4 @@
 - 2026-12-19 perf: memoize workspace lookups per request
 - 2026-12-19 chore: add pre-commit hook for formatting
 - 2026-12-19 feat: add parallel stream sync with worker pool
+- 2026-12-19 perf: stream large catalogs instead of buffering
