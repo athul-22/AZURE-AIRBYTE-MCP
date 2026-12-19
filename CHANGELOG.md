@@ -295,3 +295,4 @@
 - 2026-12-19 perf: reduce connection-pool churn in sync worker
 - 2026-12-19 refactor: collapse duplicated error-mapping tables
 - 2026-12-19 fix: fix nil map write in connector config merge
+- 2026-12-19 docs: expand MCP tool reference table
