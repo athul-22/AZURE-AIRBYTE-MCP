@@ -311,3 +311,4 @@
 - 2026-12-19 feat: add webhook trigger for manual syncs
 - 2026-12-19 refactor: move source auth handling into provider layer
 - 2026-12-19 perf: memoize workspace lookups per request
+- 2026-12-19 chore: add pre-commit hook for formatting
