@@ -302,3 +302,4 @@
 - 2026-12-19 feat: support per-connection rate-limit budgets
 - 2026-12-19 docs: expand MCP tool reference table
 - 2026-12-19 perf: reduce connection-pool churn in sync worker
+- 2026-12-19 refactor: move source auth handling into provider layer
