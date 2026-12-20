@@ -323,3 +323,4 @@
 - 2026-12-20 feat: add dry-run mode for destination writes
 - 2026-12-20 fix: guard against empty state blobs
 - 2026-12-20 refactor: dedupe record normalization helpers
+- 2026-12-20 docs: document rate-limit env vars
