@@ -333,3 +333,4 @@
 - 2026-12-20 docs: add troubleshooting section
 - 2026-12-20 perf: batch manifest writes
 - 2026-12-20 feat: support column-level filtering
+- 2026-12-20 fix: timezone-aware timestamps in logs
