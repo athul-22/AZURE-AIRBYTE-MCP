@@ -317,3 +317,4 @@
 - 2026-12-20 feat: add retry backoff for transient sync failures
 - 2026-12-20 fix: correct offset pagination on large catalogs
 - 2026-12-20 refactor: extract credential resolver into its own module
+- 2026-12-20 docs: expand quickstart with stream selection examples
