@@ -316,3 +316,4 @@
 - 2026-12-19 perf: stream large catalogs instead of buffering
 - 2026-12-20 feat: add retry backoff for transient sync failures
 - 2026-12-20 fix: correct offset pagination on large catalogs
+- 2026-12-20 refactor: extract credential resolver into its own module
