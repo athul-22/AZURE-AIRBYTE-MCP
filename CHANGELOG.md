@@ -325,3 +325,4 @@
 - 2026-12-20 refactor: dedupe record normalization helpers
 - 2026-12-20 docs: document rate-limit env vars
 - 2026-12-20 feat: expose per-stream metrics endpoint
+- 2026-12-20 fix: handle 429 with jittered retry
