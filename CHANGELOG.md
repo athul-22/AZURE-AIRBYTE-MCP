@@ -328,3 +328,4 @@
 - 2026-12-20 fix: handle 429 with jittered retry
 - 2026-12-20 chore: clean up legacy config keys
 - 2026-12-20 refactor: split catalog builder into pure functions
+- 2026-12-20 feat: add incremental checkpointing
