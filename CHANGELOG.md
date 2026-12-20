@@ -331,3 +331,4 @@
 - 2026-12-20 feat: add incremental checkpointing
 - 2026-12-20 fix: close sockets on abort
 - 2026-12-20 docs: add troubleshooting section
+- 2026-12-20 perf: batch manifest writes
