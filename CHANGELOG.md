@@ -321,3 +321,4 @@
 - 2026-12-20 chore: bump airbyte protocol pin
 - 2026-12-20 perf: cache connector schema lookups
 - 2026-12-20 feat: add dry-run mode for destination writes
+- 2026-12-20 fix: guard against empty state blobs
