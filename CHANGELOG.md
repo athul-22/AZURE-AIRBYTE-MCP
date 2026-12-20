@@ -319,3 +319,4 @@
 - 2026-12-20 refactor: extract credential resolver into its own module
 - 2026-12-20 docs: expand quickstart with stream selection examples
 - 2026-12-20 chore: bump airbyte protocol pin
+- 2026-12-20 perf: cache connector schema lookups
