@@ -338,3 +338,4 @@
 - 2026-12-21 fix: dedupe conflicting stream names
 - 2026-12-21 refactor: unify error taxonomy
 - 2026-12-21 chore: prune unused deps
+- 2026-12-21 docs: clarify auth flow
