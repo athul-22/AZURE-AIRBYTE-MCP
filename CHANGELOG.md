@@ -343,3 +343,4 @@
 - 2026-12-21 fix: flaky integration test teardown
 - 2026-12-21 perf: stream-transform zero-copy path
 - 2026-12-21 refactor: move state store behind interface
+- 2026-12-21 feat: add webhook audit trail
