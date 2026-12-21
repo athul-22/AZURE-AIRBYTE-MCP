@@ -336,3 +336,4 @@
 - 2026-12-20 fix: timezone-aware timestamps in logs
 - 2026-12-21 feat: add source health probe
 - 2026-12-21 fix: dedupe conflicting stream names
+- 2026-12-21 refactor: unify error taxonomy
