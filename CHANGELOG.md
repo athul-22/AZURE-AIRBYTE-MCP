@@ -347,3 +347,4 @@
 - 2026-12-21 fix: newline injection in csv export
 - 2026-12-21 chore: regenerate lockfile
 - 2026-12-21 feat: parallel destination warmup
+- 2026-12-21 fix: handle unicode stream ids
