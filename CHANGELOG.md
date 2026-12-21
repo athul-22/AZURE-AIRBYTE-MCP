@@ -334,3 +334,4 @@
 - 2026-12-20 perf: batch manifest writes
 - 2026-12-20 feat: support column-level filtering
 - 2026-12-20 fix: timezone-aware timestamps in logs
+- 2026-12-21 feat: add source health probe
