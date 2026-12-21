@@ -346,3 +346,4 @@
 - 2026-12-21 feat: add webhook audit trail
 - 2026-12-21 fix: newline injection in csv export
 - 2026-12-21 chore: regenerate lockfile
+- 2026-12-21 feat: parallel destination warmup
