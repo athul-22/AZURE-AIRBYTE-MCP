@@ -348,3 +348,4 @@
 - 2026-12-21 chore: regenerate lockfile
 - 2026-12-21 feat: parallel destination warmup
 - 2026-12-21 fix: handle unicode stream ids
+- 2026-12-21 refactor: collapse retry helpers
