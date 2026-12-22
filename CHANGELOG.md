@@ -363,3 +363,4 @@
 - 2026-12-22 feat: support incremental append+dedup for Postgres source
 - 2026-12-22 feat: handle cursor-field auto-detection edge cases
 - 2026-12-22 perf: avoid double-fetch in connection health check
+- 2026-12-22 docs: document env vars in README
