@@ -350,3 +350,4 @@
 - 2026-12-21 fix: handle unicode stream ids
 - 2026-12-21 refactor: collapse retry helpers
 - 2026-12-22 perf: batch catalog reads to cut discovery latency
+- 2026-12-22 docs: document env vars in README
