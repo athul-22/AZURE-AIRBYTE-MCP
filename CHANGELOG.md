@@ -353,3 +353,4 @@
 - 2026-12-22 docs: document env vars in README
 - 2026-12-22 feat: add stream-level state checkpointing
 - 2026-12-22 perf: cache source-definition lookups for 5 min
+- 2026-12-22 perf: cache source-definition lookups for 5 min
