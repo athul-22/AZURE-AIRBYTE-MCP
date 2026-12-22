@@ -354,3 +354,4 @@
 - 2026-12-22 feat: add stream-level state checkpointing
 - 2026-12-22 perf: cache source-definition lookups for 5 min
 - 2026-12-22 perf: cache source-definition lookups for 5 min
+- 2026-12-22 refactor: extract sync-config builder into its own module
