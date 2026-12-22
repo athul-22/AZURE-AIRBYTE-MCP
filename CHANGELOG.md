@@ -351,3 +351,4 @@
 - 2026-12-21 refactor: collapse retry helpers
 - 2026-12-22 perf: batch catalog reads to cut discovery latency
 - 2026-12-22 docs: document env vars in README
+- 2026-12-22 feat: add stream-level state checkpointing
