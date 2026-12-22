@@ -355,3 +355,4 @@
 - 2026-12-22 perf: cache source-definition lookups for 5 min
 - 2026-12-22 perf: cache source-definition lookups for 5 min
 - 2026-12-22 refactor: extract sync-config builder into its own module
+- 2026-12-22 chore: bump airbyte-api dep to 0.52.x
