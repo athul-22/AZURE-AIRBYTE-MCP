@@ -365,3 +365,4 @@
 - 2026-12-22 perf: avoid double-fetch in connection health check
 - 2026-12-22 docs: document env vars in README
 - 2026-12-22 feat: add retry-with-backoff to destination sync
+- 2026-12-22 docs: expand MCP server setup instructions
