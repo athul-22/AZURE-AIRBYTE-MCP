@@ -375,3 +375,4 @@
 - 2026-12-23 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-23 feat: add schema-eviction policy for stale streams
 - 2026-12-23 feat: add stream-level state checkpointing
+- 2026-12-23 fix: fix off-by-one in page-size clamp
