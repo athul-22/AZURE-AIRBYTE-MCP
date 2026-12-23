@@ -372,3 +372,4 @@
 - 2026-12-23 fix: close leaked HTTP session on worker crash
 - 2026-12-23 refactor: extract sync-config builder into its own module
 - 2026-12-23 refactor: replace ad-hoc dicts with pydantic models
+- 2026-12-23 refactor: unify error wrapping in MCP tool handlers
