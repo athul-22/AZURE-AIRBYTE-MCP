@@ -391,3 +391,4 @@
 - 2026-12-23 docs: expand MCP server setup instructions
 - 2026-12-23 refactor: collapse retry helpers into shared util
 - 2026-12-23 perf: avoid double-fetch in connection health check
+- 2026-12-23 refactor: split monolithic main.py dispatch into handlers
