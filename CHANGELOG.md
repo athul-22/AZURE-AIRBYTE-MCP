@@ -369,3 +369,4 @@
 - 2026-12-22 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-22 docs: expand MCP server setup instructions
 - 2026-12-22 docs: document env vars in README
+- 2026-12-23 fix: close leaked HTTP session on worker crash
