@@ -382,3 +382,4 @@
 - 2026-12-23 fix: close leaked HTTP session on worker crash
 - 2026-12-23 refactor: extract sync-config builder into its own module
 - 2026-12-23 feat: add schema-eviction policy for stale streams
+- 2026-12-23 perf: batch catalog reads to cut discovery latency
