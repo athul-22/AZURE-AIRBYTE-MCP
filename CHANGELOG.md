@@ -392,3 +392,4 @@
 - 2026-12-23 refactor: collapse retry helpers into shared util
 - 2026-12-23 perf: avoid double-fetch in connection health check
 - 2026-12-23 refactor: split monolithic main.py dispatch into handlers
+- 2026-12-23 refactor: replace ad-hoc dicts with pydantic models
