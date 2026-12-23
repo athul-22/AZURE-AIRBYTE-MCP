@@ -374,3 +374,4 @@
 - 2026-12-23 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-23 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-23 feat: add schema-eviction policy for stale streams
+- 2026-12-23 feat: add stream-level state checkpointing
