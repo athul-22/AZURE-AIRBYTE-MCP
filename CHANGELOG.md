@@ -386,3 +386,4 @@
 - 2026-12-23 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-23 fix: retry on 429 from Airbyte API with jitter
 - 2026-12-23 chore: add CI lint config
+- 2026-12-23 chore: update .gitignore for venv artifacts
