@@ -377,3 +377,4 @@
 - 2026-12-23 feat: add stream-level state checkpointing
 - 2026-12-23 fix: fix off-by-one in page-size clamp
 - 2026-12-23 fix: fix off-by-one in page-size clamp
+- 2026-12-23 chore: update .gitignore for venv artifacts
