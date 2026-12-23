@@ -388,3 +388,4 @@
 - 2026-12-23 chore: add CI lint config
 - 2026-12-23 chore: update .gitignore for venv artifacts
 - 2026-12-23 fix: fix off-by-one in page-size clamp
+- 2026-12-23 docs: expand MCP server setup instructions
