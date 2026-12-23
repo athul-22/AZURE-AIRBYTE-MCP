@@ -381,3 +381,4 @@
 - 2026-12-23 chore: add CI lint config
 - 2026-12-23 fix: close leaked HTTP session on worker crash
 - 2026-12-23 refactor: extract sync-config builder into its own module
+- 2026-12-23 feat: add schema-eviction policy for stale streams
