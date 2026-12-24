@@ -417,3 +417,4 @@
 - 2026-12-24 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-24 chore: bump airbyte-api dep to 0.52.x
 - 2026-12-24 feat: handle cursor-field auto-detection edge cases
+- 2026-12-24 feat: add stream-level state checkpointing
