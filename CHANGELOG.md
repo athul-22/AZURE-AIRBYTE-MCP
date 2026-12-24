@@ -410,3 +410,4 @@
 - 2026-12-24 docs: document env vars in README
 - 2026-12-24 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-24 chore: tidy unused imports
+- 2026-12-24 docs: add connection-troubleshooting section
