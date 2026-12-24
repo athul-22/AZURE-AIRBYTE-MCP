@@ -425,3 +425,4 @@
 - 2026-12-24 feat: handle cursor-field auto-detection edge cases
 - 2026-12-24 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-24 docs: expand MCP server setup instructions
+- 2026-12-24 refactor: replace ad-hoc dicts with pydantic models
