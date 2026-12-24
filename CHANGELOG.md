@@ -404,3 +404,4 @@
 - 2026-12-24 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-24 chore: update .gitignore for venv artifacts
 - 2026-12-24 chore: pin requirements for reproducible builds
+- 2026-12-24 refactor: unify error wrapping in MCP tool handlers
