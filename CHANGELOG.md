@@ -420,3 +420,4 @@
 - 2026-12-24 feat: add stream-level state checkpointing
 - 2026-12-24 docs: note rate limits for Airbyte Cloud API
 - 2026-12-24 perf: batch catalog reads to cut discovery latency
+- 2026-12-24 fix: handle stale cursor state after failed sync
