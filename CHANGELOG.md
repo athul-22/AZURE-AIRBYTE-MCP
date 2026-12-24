@@ -406,3 +406,4 @@
 - 2026-12-24 chore: pin requirements for reproducible builds
 - 2026-12-24 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-24 feat: add schema-eviction policy for stale streams
+- 2026-12-24 chore: pin requirements for reproducible builds
