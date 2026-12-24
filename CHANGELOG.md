@@ -396,3 +396,4 @@
 - 2026-12-23 fix: handle stale cursor state after failed sync
 - 2026-12-24 chore: update .gitignore for venv artifacts
 - 2026-12-24 chore: update .gitignore for venv artifacts
+- 2026-12-24 refactor: split monolithic main.py dispatch into handlers
