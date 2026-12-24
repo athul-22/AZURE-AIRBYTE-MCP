@@ -398,3 +398,4 @@
 - 2026-12-24 chore: update .gitignore for venv artifacts
 - 2026-12-24 refactor: split monolithic main.py dispatch into handlers
 - 2026-12-24 perf: avoid double-fetch in connection health check
+- 2026-12-24 feat: add retry-with-backoff to destination sync
