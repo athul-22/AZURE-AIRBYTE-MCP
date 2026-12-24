@@ -414,3 +414,4 @@
 - 2026-12-24 refactor: collapse retry helpers into shared util
 - 2026-12-24 feat: support incremental append+dedup for Postgres source
 - 2026-12-24 feat: add schema-eviction policy for stale streams
+- 2026-12-24 refactor: unify error wrapping in MCP tool handlers
