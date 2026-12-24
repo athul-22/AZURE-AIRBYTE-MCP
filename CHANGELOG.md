@@ -411,3 +411,4 @@
 - 2026-12-24 refactor: unify error wrapping in MCP tool handlers
 - 2026-12-24 chore: tidy unused imports
 - 2026-12-24 docs: add connection-troubleshooting section
+- 2026-12-24 refactor: collapse retry helpers into shared util
