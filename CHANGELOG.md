@@ -403,3 +403,4 @@
 - 2026-12-24 fix: handle None workspace_id in list-connections
 - 2026-12-24 fix: resolve KeyError on missing airbyte_stream metadata
 - 2026-12-24 chore: update .gitignore for venv artifacts
+- 2026-12-24 chore: pin requirements for reproducible builds
