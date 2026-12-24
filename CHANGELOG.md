@@ -427,3 +427,4 @@
 - 2026-12-24 docs: expand MCP server setup instructions
 - 2026-12-24 refactor: replace ad-hoc dicts with pydantic models
 - 2026-12-24 fix: fix off-by-one in page-size clamp
+- 2026-12-24 docs: add connection-troubleshooting section
