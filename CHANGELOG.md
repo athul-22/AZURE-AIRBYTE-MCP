@@ -415,3 +415,4 @@
 - 2026-12-24 feat: support incremental append+dedup for Postgres source
 - 2026-12-24 feat: add schema-eviction policy for stale streams
 - 2026-12-24 refactor: unify error wrapping in MCP tool handlers
+- 2026-12-24 chore: bump airbyte-api dep to 0.52.x
