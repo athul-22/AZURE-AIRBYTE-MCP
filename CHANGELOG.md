@@ -401,3 +401,4 @@
 - 2026-12-24 feat: add retry-with-backoff to destination sync
 - 2026-12-24 docs: note rate limits for Airbyte Cloud API
 - 2026-12-24 fix: handle None workspace_id in list-connections
+- 2026-12-24 fix: resolve KeyError on missing airbyte_stream metadata
